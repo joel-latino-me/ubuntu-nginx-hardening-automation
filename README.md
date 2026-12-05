@@ -1,8 +1,6 @@
 # 🛡️ Ubuntu Server Hardening & NGINX Automation
 
-![Ubuntu](https://shields.io)
-![NGINX](https://shields.io)
-![Bash Script](https://shields.io)
+**`Linux` • `Ubuntu Server` • `NGINX` • `UFW Firewall` • `Bash Scripting` • `Cron`**
 
 Projeto prático de administração de sistemas Linux focado no provisionamento de um servidor web **NGINX**, aplicação de políticas restritivas de firewall (**UFW**), gestão granular de permissões e automação de rotinas de **Backup e Retenção de Logs**.
 
