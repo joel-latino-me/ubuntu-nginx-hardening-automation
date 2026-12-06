@@ -63,6 +63,13 @@ Projeto prático de administração de sistemas Linux focado no provisionamento 
 <img width="744" height="76" alt="image" src="https://github.com/user-attachments/assets/83f4890b-d137-4456-89cd-8de1620d217a" />
 
 
+*  **Validação de Superfície de Ataque e Conectividade:**
+* Execução de testes de varrimento TCP (`netcat`) para validar a eficácia das regras da firewall **UFW** e garantir o princípio da exposição mínima:
+  * **Portas Autorizadas (`22/SSH` e `80/HTTP`):** Ativas e a aceitar ligações (`succeeded`).
+  * **Portas Não Utilizadas (`21/FTP` e `3306/MySQL`):** Bloqueadas/recusadas, confirmando ausência de serviços desnecessários expostos.
+
+<img width="886" height="87" alt="image" src="https://github.com/user-attachments/assets/d031227a-66e7-479b-8c9d-d3fd9c4f39b6" />
+
 
 ---
 
